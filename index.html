@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>图片生成文案</title>
+</head>
+<body>
+
+  <h2>上传图片，生成文案</h2>
+
+  <input type="file" id="imageInput" accept="image/*"><br><br>
+
+  <select id="style">
+    <option value="昭和风">昭和风</option>
+    <option value="日常随笔">日常随笔</option>
+    <option value="Facebook 风格">Facebook 风格</option>
+  </select><br><br>
+
+  <button onclick="generate()">生成文案</button>
+
+  <pre id="result"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>
